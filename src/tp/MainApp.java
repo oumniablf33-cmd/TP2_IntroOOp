@@ -56,6 +56,7 @@ package tp;
 		 // F. Try to access a private field directly ( UNCOMMENT TO SEE
 		
 		 // book1 . price = -5.0; // Compile error : price has private
+			// book1 . price = -5.0; // Compile error : price has private
 		 
 		 }
 		 }
